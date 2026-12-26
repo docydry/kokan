@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Kokan",
+  "short_name": "Kokan",
+  "description": "Poäng, spelhistorik och statistik för kortspelet Kokan.",
+  "lang": "sv",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f3",
+  "theme_color": "#f6f7f3",
+  "icons": [
+    { "src": "./icons/kokan-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/kokan-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

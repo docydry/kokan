@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f7f3">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Kokan">
+  <meta name="description" content="För poäng i Kokan, individuellt eller i lag.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Kokan</title>
+  <link rel="icon" href="./icons/kokan-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/kokan-180.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <header class="masthead">
+    <img src="./icons/kokan-192.png" width="36" height="36" alt="">
+    <span>Kokan</span>
+  </header>
+  <div id="update" hidden><button class="secondary" type="button">Uppdatera Kokan</button></div>
+  <main id="main"></main>
+  <p id="status" role="status" hidden></p>
+  <nav aria-label="Huvudnavigation" id="nav"></nav>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+</body>
+</html>
